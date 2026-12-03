@@ -4,7 +4,7 @@ A Linux-first, cross-platform Flydigi Vader 4 Pro onboard memory configurator (`
 
 Unlike host-side remappers (`input-remapper`, Steam Input), `vader4ctl` reads and writes the Vader 4 Pro's **4 onboard flash profiles** directly so button mappings, stick/trigger tuning, hardware macros, gyro-to-stick, RGB lighting, rumble strength, and global settings run directly on the controller across Linux machines without any background daemon.
 
-> **Disclaimer:** Unofficial community tool for Linux and cross-platform interoperability. Not affiliated with, endorsed by, or supported by Flydigi. Always keep slot backups before writing to onboard flash.
+> **Disclaimer:** Unofficial community tool for Linux and cross-platform interoperability — **100% written by an AI agent** (with human direction and live hardware testing). Not affiliated with, endorsed by, or supported by Flydigi. Review the code and always keep slot backups before writing to onboard flash.
 
 ![vader4-gui screenshot](docs/screenshot-gui.png)
 
