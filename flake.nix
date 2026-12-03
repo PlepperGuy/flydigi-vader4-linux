@@ -20,7 +20,7 @@
       ];
       vader4ctlPkg = pkgs.rustPlatform.buildRustPackage {
         pname = "vader4ctl";
-        version = "0.1.0";
+        version = "0.1.1";
         src = ./.;
 
         cargoLock = {
@@ -41,18 +41,10 @@
         postInstall = ''
           install -Dm644 udev/99-flydigi-vader4.rules \
             "$out/lib/udev/rules.d/99-flydigi-vader4.rules"
-
-          mkdir -p "$out/share/applications"
-          cat > "$out/share/applications/vader4-gui.desktop" <<'EOF'
-[Desktop Entry]
-Type=Application
-Name=Vader 4 Pro Configurator
-Comment=Configure Flydigi Vader 4 Pro onboard memory over wired USB
-Exec=vader4-gui
-Icon=input-gaming
-Terminal=false
-Categories=Settings;HardwareSettings;Utility;
-EOF
+          install -Dm644 packaging/vader4-gui.desktop \
+            "$out/share/applications/vader4-gui.desktop"
+          install -Dm644 packaging/vader4-gui.svg \
+            "$out/share/icons/hicolor/scalable/apps/vader4-gui.svg"
 
           wrapProgram "$out/bin/vader4-gui" \
             --prefix LD_LIBRARY_PATH : "${pkgs.lib.makeLibraryPath guiLibs}"

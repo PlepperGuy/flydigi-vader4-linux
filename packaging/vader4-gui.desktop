@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Vader 4 Pro Configurator
+Comment=Configure Flydigi Vader 4 Pro onboard memory over wired USB
+Exec=vader4-gui
+Icon=vader4-gui
+Terminal=false
+Categories=Settings;HardwareSettings;Utility;
+Keywords=flydigi;vader4;gamepad;controller;remap;

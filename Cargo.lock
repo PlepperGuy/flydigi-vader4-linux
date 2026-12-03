@@ -3321,7 +3321,7 @@ checksum = "3a3b425286980a367278453f3b6d28cdcb134b574e5a35824a6ff5eebad50bb6"
 
 [[package]]
 name = "vader4-cli"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "clap",
  "vader4-core",
@@ -3329,7 +3329,7 @@ dependencies = [
 
 [[package]]
 name = "vader4-core"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "hidapi",
  "rusb",
@@ -3341,7 +3341,7 @@ dependencies = [
 
 [[package]]
 name = "vader4-gui"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "eframe",
  "vader4-core",

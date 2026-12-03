@@ -32,6 +32,25 @@ Unlike host-side remappers (`input-remapper`, Steam Input), `vader4ctl` reads an
 
 ## Build, Install & Test
 
+### Install from GitHub Releases (`.deb`, `.rpm`, `AppImage`, `.tar.gz`)
+
+Prebuilt `x86_64` Linux packages are attached on the [Releases page](https://github.com/PlepperGuy/flydigi-vader4-linux/releases):
+
+```bash
+# Debian / Ubuntu / Pop!_OS / Linux Mint (includes udev rules + desktop launcher)
+sudo apt install ./vader4ctl_*_amd64.deb
+
+# Fedora / openSUSE (includes udev rules + desktop launcher)
+sudo dnf install ./vader4ctl-*.x86_64.rpm
+
+# Portable AppImage (Steam Deck / Bazzite / any Linux; install udev rules separately below)
+chmod +x vader4-gui-*-x86_64.AppImage && ./vader4-gui-*-x86_64.AppImage
+```
+
+Unplug and replug the controller after installing udev rules.
+
+### Build from Source (Cargo)
+
 ```bash
 # Linux system build dependencies (Debian/Ubuntu example)
 sudo apt install libudev-dev libhidapi-dev libusb-1.0-0-dev
