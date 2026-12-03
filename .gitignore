@@ -1,0 +1,16 @@
+# Rust build artifacts
+/target
+**/*.rs.bk
+*.pdb
+
+# Local protocol captures & controller flash backups
+backups/
+captures/
+*.bin
+*.pcapng
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

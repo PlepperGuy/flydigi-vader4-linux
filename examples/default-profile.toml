@@ -1,0 +1,128 @@
+# Flydigi Vader 4 Pro — Example Onboard Profile (Schema v1)
+schema_version = 1
+name = "Default Competitive"
+
+[basic]
+active_slot = 1
+polling_rate_hz = 1000
+sleep_timeout_min = 15
+swap_ab_xy = false
+dpad_8way = true
+
+[buttons]
+[[buttons.mappings]]
+physical = "m1"
+action = { type = "gamepad_button", button = "a" }
+
+[[buttons.mappings]]
+physical = "m2"
+action = { type = "gamepad_button", button = "b" }
+
+[[buttons.mappings]]
+physical = "m3"
+action = { type = "gamepad_button", button = "x" }
+
+[[buttons.mappings]]
+physical = "m4"
+action = { type = "gamepad_button", button = "y" }
+
+[[buttons.mappings]]
+physical = "c"
+action = { type = "keyboard_key", key = "F12" }
+
+[[buttons.mappings]]
+physical = "z"
+action = { type = "macro", id = 1 }
+
+[sticks.left]
+inner_deadzone = 3
+outer_deadzone = 100
+anti_deadzone = 0
+center_sensitivity = 100
+circularity = "radial"
+invert_x = false
+invert_y = false
+curve = [
+  { x = 0, y = 0 },
+  { x = 35, y = 35 },
+  { x = 70, y = 70 },
+  { x = 100, y = 100 },
+]
+
+[sticks.right]
+inner_deadzone = 2
+outer_deadzone = 100
+anti_deadzone = 0
+center_sensitivity = 100
+circularity = "radial"
+invert_x = false
+invert_y = false
+curve = [
+  { x = 0, y = 0 },
+  { x = 30, y = 25 },
+  { x = 65, y = 60 },
+  { x = 100, y = 100 },
+]
+
+[triggers.left]
+mode = "analog"
+inner_deadzone = 2
+outer_deadzone = 100
+hair_trigger_point = 15
+vibration_mode = "off"
+vibration_strength = 0
+curve = [
+  { x = 0, y = 0 },
+  { x = 50, y = 50 },
+  { x = 100, y = 100 },
+]
+
+[triggers.right]
+mode = "hair_trigger"
+inner_deadzone = 2
+outer_deadzone = 100
+hair_trigger_point = 10
+vibration_mode = "off"
+vibration_strength = 0
+curve = [
+  { x = 0, y = 0 },
+  { x = 50, y = 50 },
+  { x = 100, y = 100 },
+]
+
+[macros]
+[[macros.definitions]]
+id = 1
+name = "Quick Reload Tap"
+trigger_mode = "once"
+steps = [
+  { type = "press", button = "x" },
+  { type = "wait_ms", ms = 45 },
+  { type = "release", button = "x" },
+]
+
+[gyro]
+output_mode = "off"
+activation = { type = "hold_button", button = "lt" }
+sensitivity_x = 100
+sensitivity_y = 100
+deadzone = 2
+invert_x = false
+invert_y = false
+curve = [
+  { x = 0, y = 0 },
+  { x = 50, y = 50 },
+  { x = 100, y = 100 },
+]
+
+[lighting]
+mode = "static"
+brightness = 60
+speed = 50
+color = { r = 0, g = 180, b = 255 }
+
+[rumble]
+grip_left = 70
+grip_right = 70
+trigger_left = 50
+trigger_right = 50
