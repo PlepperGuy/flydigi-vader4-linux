@@ -6,6 +6,8 @@ Unlike host-side remappers (`input-remapper`, Steam Input), `vader4ctl` reads an
 
 > **Disclaimer:** Unofficial community tool for Linux and cross-platform interoperability. Not affiliated with, endorsed by, or supported by Flydigi. Always keep slot backups before writing to onboard flash.
 
+![vader4-gui screenshot](docs/screenshot-gui.png)
+
 ## Features
 
 - **Button Remapping:** A/B/X/Y, LB/RB/LT/RT, LS/RS, D-Pad, Start/Select/Home, **C/Z**, and **M1–M4** paddles -> gamepad buttons, disabled/host-emulation stubs, onboard macros, and turbo (hold/click).
